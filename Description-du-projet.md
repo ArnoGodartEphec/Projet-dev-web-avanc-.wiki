@@ -1,0 +1,3 @@
+# Description du projet
+
+* Noob Cooking est un site web visant à aider les étudiants ou les personnes très peu expérimentées en cuisine. Ce site offre est communautaire et donc offre la possibilité à quiconque souhaite partager son expérience culinaire en postant sa propre recette. L'idée ici est de proposer des recettes très simples, ne nécessitant pas de gros budget ainsi que réalisable dans un temps correcte.  
