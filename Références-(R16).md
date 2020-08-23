@@ -2,7 +2,7 @@
 ### PHP
 * https://www.php.net/
 ### MAMP
-*https://www.mamp.info/en/windows/
+* https://www.mamp.info/en/windows/
 ## Tutoriaux
 ## Openclassrooms
 * https://openclassrooms.com/fr/courses/918836-concevez-votre-site-web-avec-php-et-mysql
