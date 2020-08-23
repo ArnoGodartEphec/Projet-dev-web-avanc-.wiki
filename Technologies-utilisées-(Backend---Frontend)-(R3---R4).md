@@ -17,7 +17,9 @@
 ### PHP
 * Facile à installer
 * Open-Source
-* 
+* Facile à prendre en main
+* Documentation très bien fournie
+* Langage utilisé pour la réalisation de nombreux sites webs
 
 
 
