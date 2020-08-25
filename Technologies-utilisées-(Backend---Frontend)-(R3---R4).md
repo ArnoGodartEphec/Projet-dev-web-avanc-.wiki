@@ -27,3 +27,9 @@
 ## Frontend
 * Lors de la première phase du projet (quand nous étions 3), je m'étais tourné vers la technologie React pour effectuer le frontend. Je trouvais que cela s'accordait bien avec le Node.js . Cependant, je trouve que cela ne collait pas trop au site que je voulais développer. En effet, React est très utile si un site doit être lié avec une application ou comporte beaucoup d’événements sur les différentes pages. Je me suis donc finalement tourné vers l'utilisation de la bibliothèque Bootstrap qui semble plus adéquate à mon projet.
 
+### Bootstrap
+* Est un framework CSS qui comporte en plus des plugins jQuery pour composer des pages web
+* Intègre des medias queries pour adapter les pages web à tous les supports de visualisation
+* Très utilisé dans les sites web
+* Très bien documenté
+
